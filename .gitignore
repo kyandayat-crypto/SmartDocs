@@ -1,0 +1,11 @@
+node_modules/
+venv/
+__pycache__/
+.env
+*.pyc
+storage/*
+!storage/.gitkeep
+dist/
+
+backend/storage/*
+!backend/storage/.gitkeep
